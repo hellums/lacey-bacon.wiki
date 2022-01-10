@@ -11,3 +11,5 @@
 * https://meric.mo.gov/data/cost-living-data-series
 * https://en.m.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_GDP_per_capita
 * https://nces.ed.gov/programs/digest/d17/tables/dt17_702.60.asp (internet connections)
+* https://blog.hubspot.com/blog/tabid/6307/bid/7905/twitter-usage-per-capita-how-states-compare-infographic.aspx
+* https://www.samba.tv/resources/the-state-of-viewership-q3-2020 (TV activity by state)
