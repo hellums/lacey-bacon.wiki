@@ -4,3 +4,4 @@
 * https://en.m.wikipedia.org/wiki/List_of_U.S._states_by_non-Hispanic_or_Latino_white_population
 * https://worldpopulationreview.com/state-rankings/male-to-female-ratio-by-state
 * https://www.statista.com/statistics/200445/reported-violent-crime-rate-in-the-us-states/
+* https://healthyframework.com/dating/marriage-and-divorce-trends/#national-marriage-divorce-rates
