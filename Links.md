@@ -2,7 +2,5 @@
 
 * https://www.google.com/amp/s/www.nytimes.com/2021/04/06/us/politics/capitol-riot-study.amp.html
 * https://en.m.wikipedia.org/wiki/List_of_U.S._states_by_non-Hispanic_or_Latino_white_population
-*
-https://worldpopulationreview.com/state-rankings/male-to-female-ratio-by-state
-*
-https://www.statista.com/statistics/200445/reported-violent-crime-rate-in-the-us-states/
+* https://worldpopulationreview.com/state-rankings/male-to-female-ratio-by-state
+* https://www.statista.com/statistics/200445/reported-violent-crime-rate-in-the-us-states/
