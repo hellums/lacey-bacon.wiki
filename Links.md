@@ -10,3 +10,4 @@
 * https://wallethub.com/edu/states-most-least-dependent-on-the-federal-government/2700
 * https://meric.mo.gov/data/cost-living-data-series
 * https://en.m.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_GDP_per_capita
+* https://nces.ed.gov/programs/digest/d17/tables/dt17_702.60.asp (internet connections)
