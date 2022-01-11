@@ -1,1 +1,1 @@
-Welcome to the wiki for this project.
+Welcome to the wiki for this project. It contains some content and links associated with the project, but not part of the actual code or cloned repositories.
