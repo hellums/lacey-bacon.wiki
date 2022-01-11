@@ -1,4 +1,4 @@
-# Links Related to Project
+To launch links in a new tab, use CTRL+click (Windows/Linux) or CMD+click (on MacOS)
 
 * https://www.google.com/amp/s/www.nytimes.com/2021/04/06/us/politics/capitol-riot-study.amp.html
 * https://en.m.wikipedia.org/wiki/List_of_U.S._states_by_non-Hispanic_or_Latino_white_population
