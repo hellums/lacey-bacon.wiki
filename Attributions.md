@@ -1,0 +1,2 @@
+# Some source locations for tips and tricks on related code
+* [Rafael - How to create a menu for a python console application?](https://computinglearner.com/how-to-create-a-menu-for-a-python-console-application/)
