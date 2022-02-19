@@ -29,3 +29,6 @@ To launch links in a new tab, use CTRL+click (Windows/Linux) or CMD+click (on Ma
 *
 https://www.google.com/amp/s/www.popsugar.com/entertainment/Which-Actors-Have-Been-Most-Hallmark-Movies-45523532/amp (number of movies)
 
+*
+https://beautiful-soup-4.readthedocs.io/en/latest/ (bs4)
+
