@@ -18,7 +18,7 @@ My prior programming involved C, Turbo Pascal, and Assembler for the Pentagon (m
 - Pandas
 - Matplotlib 
 - Networkx (node/edge, centrality)
-- Selenium, BeautifulSoup (supplemental work, not in submission)
+- Selenium, BeautifulSoup, Angular, Node.js (supplemental work, not in submission)
 - Docker (introductory)
 - Cookiecutter (introductory)
 - IMDB (data source for movies and custom watchlist)
