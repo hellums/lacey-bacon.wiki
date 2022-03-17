@@ -2,21 +2,16 @@ Welcome to the Wiki for this project. Or the Wiki Wiki as we'd say in Hawaii. It
 
 # Technologies Used in Class and Project
 - GitHub, Git
-- Slack, Pluralsight
+- Slack, PluralSight
 - Visual Studio Code
 - Python, Anaconda
-- Flask, Jinja
-- APIs
+- Flask, Jinja, API
 - HTML, CSS, Bootstrap
-- SQLite3
-- Unittest
-- Jupyter Notebook
-- Pandas
-- Matplotlib 
-- Networkx (node/edge, centrality)
-- Selenium, BeautifulSoup, Angular, Node.js (supplemental work, not in submission)
-- Docker (introductory)
-- Cookiecutter (introductory)
+- SQLite3, Unittest
+- Pandas, Jupyter Notebook
+- Matplotlib, Networkx (node/edge, centrality)
+- Selenium, BeautifulSoup, Node.js (supplemental work, not in submission)
+- Docker, CookieCutter (introductory)
 - IMDB (data source for movies and custom watchlist)
 - "Balanced" scale, 1 witch, 1 duck, very small rocks (that float)
 - 2 African swallows, 1 coconut, twine for sling-loading
