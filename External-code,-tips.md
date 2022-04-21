@@ -4,7 +4,6 @@ To launch links in a new tab, use CTRL+click (Windows/Linux) or CMD+click (on Ma
 * [Jupyter Notebooks inside VS Code](https://youtu.be/_C0vbLV6WdA)
 * [Flask Tutorial 1](https://flask.palletsprojects.com/en/2.0.x/tutorial/factory/#the-application-factory) ---
 [Flask Tutorial 2](https://www.digitalocean.com/community/tutorials/how-to-make-a-web-application-using-flask-in-python-3) --- [Flask Tutorial 3](https://flask.palletsprojects.com/en/2.0.x/quickstart/) --- [Flask API](https://programminghistorian.org/en/lessons/creating-apis-with-python-and-flask)
-* [Angular Tutorial](https://app.pluralsight.com/library/courses/angular-2-getting-started-update/table-of-contents)
 * [PYTHON DOCS](https://docs.Python.org)
 
   - [Setup and Usage](https://docs.python.org/3/using/index.html)
